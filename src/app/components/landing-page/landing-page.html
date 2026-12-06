@@ -1,1 +1,105 @@
-<p>landing-page works!</p>
+<div class="landing-page-container">
+    <div class="hero-section">
+        <div class="slideshow-container">
+            <div class="slide" *ngFor="let img of hereImages; let i = index" [class.active]="i === currentIndex">
+                <img [src]="img.imageURL" [alt]="'Slide ' + img.id" />
+            </div>
+            <button class="prev" (click)="prevSlide()">&#10094;</button>
+            <button class="next" (click)="nextSlide()">&#10095;</button>
+            <div class="dots">
+                <span *ngFor="let img of hereImages; let i = index" class="dot" [class.active]="i === currentIndex"
+                    (click)="goToSlide(i)"></span>
+            </div>
+        </div>
+    </div>
+    <div class="products">
+        <div class="header">
+            <span class="title">Products</span>
+        </div>
+        <div class="product-list">
+            <div class="product-item" *ngFor="let product of productsInfo; let i = index">
+                <img [src]="product.imageURL" [alt]="product.name" />
+                <div class="product-info">
+                    <span class="product-name">{{ product.name }}</span>
+                    <span class="product-tagline">{{ product.tagline }}</span>
+                    <span class="product-description">{{ product.description }}</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="about-moringa">
+        <div class="header">
+            <span class="title">About Moringa</span>
+        </div>
+        <div class="moringa-zigzag">
+            <div class="zigzag-item">
+                <div class="zigzag-visual">
+                    <span class="zigzag-icon">🌿</span>
+                </div>
+                <div class="zigzag-content">
+                    <span class="zigzag-num">01</span>
+                    <h3>Nutrient-Dense Superfood</h3>
+                    <p>Packed with essential vitamins A, C, E, calcium, iron, and plant protein.</p>
+                </div>
+            </div>
+
+            <div class="zigzag-item">
+                <div class="zigzag-visual">
+                    <span class="zigzag-icon">🛡️</span>
+                </div>
+                <div class="zigzag-content">
+                    <span class="zigzag-num">02</span>
+                    <h3>Boosts Immunity</h3>
+                    <p>Rich in natural antioxidants that help protect cells and strengthen defense.</p>
+                </div>
+            </div>
+
+            <div class="zigzag-item">
+                <div class="zigzag-visual">
+                    <span class="zigzag-icon">⚡</span>
+                </div>
+                <div class="zigzag-content">
+                    <span class="zigzag-num">03</span>
+                    <h3>Natural Energy</h3>
+                    <p>Sustains daily vitality and reduces fatigue without caffeine crashes.</p>
+                </div>
+            </div>
+
+            <div class="zigzag-item">
+                <div class="zigzag-visual">
+                    <span class="zigzag-icon">💚</span>
+                </div>
+                <div class="zigzag-content">
+                    <span class="zigzag-num">04</span>
+                    <h3>Supports Digestion</h3>
+                    <p>High natural fiber and anti-inflammatory properties promote gut wellness.</p>
+                </div>
+            </div>
+
+            <div class="zigzag-item">
+                <div class="zigzag-visual">
+                    <span class="zigzag-icon">✨</span>
+                </div>
+                <div class="zigzag-content">
+                    <span class="zigzag-num">05</span>
+                    <h3>Healthy Skin & Hair</h3>
+                    <p>Nourishes from within with natural amino acids and skin-loving nutrients.</p>
+                </div>
+            </div>
+
+            <div class="zigzag-item">
+                <div class="zigzag-visual">
+                    <span class="zigzag-icon">🌱</span>
+                </div>
+                <div class="zigzag-content">
+                    <span class="zigzag-num">06</span>
+                    <h3>100% Plant-Based</h3>
+                    <p>Pure, sustainably sourced everyday nourishment for the whole family.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="product-reviews">
+
+    </div>
+</div>
