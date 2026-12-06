@@ -33,7 +33,7 @@
                 "glob": "**/*",
                 "input": "public"
               },
-              "src/assets/**/*"
+              "src/assets"
             ],
             "styles": [
               "src/material-theme.scss",
