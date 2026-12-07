@@ -36,6 +36,23 @@
   padding: 0;
 }
 
+.log .navbar-brand img {
+  display: block;
+  width: 225px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 8px;
+  padding: 8px 12px;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.log .navbar-brand img:hover {
+  transform: translateY(-2px);
+  border-color: rgba(255, 255, 255, 0.2);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+
+
 .log .brand-main {
   font-family: var(--font-primary);
   font-size: 1.85rem;
@@ -164,5 +181,10 @@
   .nav-menu .nav-link {
     font-size: 0.88rem;
     text-align: center;
+  }
+
+  .footer-brand img {
+    width: 180px;
+    height: 80px;
   }
 }
