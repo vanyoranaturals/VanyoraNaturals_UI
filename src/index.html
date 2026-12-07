@@ -3,10 +3,10 @@
 
 <head>
   <meta charset="utf-8" />
-  <title>VanyoraNaturalsUI</title>
+  <title>Vanyora Naturals</title>
   <base href="/" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link id="app-favicon" rel="icon" type="image/jpeg" href="assets/logo/logo_icon.jpeg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap" rel="stylesheet" />
@@ -15,6 +15,28 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Michroma&display=swap" rel="stylesheet">
+
+  <script>
+    (function () {
+      const img = new Image();
+      img.src = 'assets/logo/logo_icon.jpeg';
+      img.onload = function () {
+        const size = 64;
+        const radius = 8; // Increase to 32 for a full circle
+        const canvas = document.createElement('canvas');
+        canvas.width = size;
+        canvas.height = size;
+        const ctx = canvas.getContext('2d');
+
+        ctx.beginPath();
+        ctx.roundRect(0, 0, size, size, radius);
+        ctx.clip();
+        ctx.drawImage(img, 0, 0, size, size);
+
+        document.getElementById('app-favicon').href = canvas.toDataURL('image/png');
+      };
+    })();
+  </script>
 </head>
 
 <body>
