@@ -81,7 +81,7 @@
 
 /* Subtle brand tagline above using pure CSS */
 .header::before {
-    content: 'NATURE IN EVERY NOURISHMENT';
+    content: 'Nature in every leaf';
     font-family: 'Josefin Sans', sans-serif;
     font-size: 0.78rem;
     font-weight: 600;
@@ -264,7 +264,7 @@
 }
 
 .about-moringa .header::before {
-    content: 'THE MIRACLE TREE';
+    content: 'Nature in Every Leaf';
     font-family: 'Josefin Sans', sans-serif;
     font-size: 0.78rem;
     font-weight: 600;

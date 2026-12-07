@@ -1,0 +1,310 @@
+.vanyora-about-wrapper {
+  width: 100%;
+  background-color: var(--soft-green-bg);
+  color: var(--black);
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+/* =========================================
+   TIER 1: HERO BANNER (Shows about-bg.png clearly)
+   ========================================= */
+.about-hero-banner {
+  position: relative;
+  width: 100%;
+  min-height: 460px;
+  display: flex;
+  align-items: flex-end;
+  padding: 64px 6%;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.hero-bg-layer {
+  position: absolute;
+  inset: 0;
+  background-image: url('/assets/about/about-bg.png');
+  background-size: cover;
+  background-position: center right;
+  background-repeat: no-repeat;
+  transform: scale(1.02);
+  transition: transform 8s ease-out;
+  z-index: 1;
+}
+
+.about-hero-banner:hover .hero-bg-layer {
+  transform: scale(1.06);
+}
+
+/* Deep emerald bottom-left scrim so white & lime typography pops while photo remains crisp */
+.hero-gradient-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    75deg,
+    rgba(16, 48, 23, 0.9) 0%,
+    rgba(36, 101, 50, 0.68) 48%,
+    rgba(36, 101, 50, 0.12) 100%
+  );
+  z-index: 2;
+}
+
+.hero-banner-content {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.hero-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(125, 194, 66, 0.55);
+  font-family: var(--font-primary);
+  font-size: 0.68rem;
+  letter-spacing: 2px;
+  color: var(--soft-green-bg);
+  margin-bottom: 20px;
+}
+
+.pulse-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--accent-green);
+  box-shadow: 0 0 12px var(--accent-green);
+}
+
+.hero-main-title {
+  margin: 0 0 16px 0;
+  font-family: var(--font-primary);
+  font-size: clamp(2rem, 3.8vw, 3.2rem);
+  line-height: 1.22;
+  color: var(--white);
+  letter-spacing: 1px;
+}
+
+.hero-main-title .highlight-text {
+  color: var(--accent-green);
+}
+
+.hero-subtitle {
+  margin: 0;
+  font-family: 'Inter', 'Segoe UI', Roboto, sans-serif;
+  font-size: 1rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: rgba(243, 249, 241, 0.88);
+  font-weight: 500;
+}
+
+/* =========================================
+   TIER 2: EDITORIAL STORY SPLIT
+   ========================================= */
+.about-story-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 80px 6% 96px 6%;
+  box-sizing: border-box;
+}
+
+.story-grid {
+  display: grid;
+  grid-template-columns: 0.35fr 0.65fr;
+  gap: 56px;
+  align-items: start;
+  margin-bottom: 72px;
+}
+
+.story-sidebar {
+  position: sticky;
+  top: 100px;
+}
+
+.section-index {
+  display: block;
+  font-family: var(--font-primary);
+  font-size: 0.7rem;
+  letter-spacing: 2px;
+  color: var(--accent-green);
+  background-color: var(--primary-green);
+  padding: 6px 14px;
+  border-radius: 6px;
+  width: fit-content;
+  margin-bottom: 16px;
+}
+
+.story-sidebar h3 {
+  margin: 0;
+  font-family: var(--font-primary);
+  font-size: 1.5rem;
+  color: var(--primary-green);
+  line-height: 1.35;
+}
+
+.sidebar-divider {
+  width: 56px;
+  height: 3px;
+  background: linear-gradient(90deg, var(--primary-green), var(--accent-green));
+  margin: 18px 0;
+  border-radius: 4px;
+}
+
+.sidebar-note {
+  margin: 0;
+  font-family: 'Inter', 'Segoe UI', Roboto, sans-serif;
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: #4b5563;
+}
+
+/* Right Column Copy */
+.story-lead {
+  margin: 0 0 28px 0;
+  font-family: 'Inter', 'Segoe UI', Roboto, sans-serif;
+  font-size: 1.24rem;
+  line-height: 1.75;
+  color: #111827;
+  font-weight: 400;
+}
+
+.story-lead strong {
+  color: var(--primary-green);
+  font-weight: 700;
+}
+
+.story-manifesto {
+  margin: 0 0 32px 0;
+  padding: 26px 30px;
+  background-color: var(--white);
+  border-left: 5px solid var(--accent-green);
+  border-radius: 0 18px 18px 0;
+  box-shadow: 0 14px 36px rgba(36, 101, 50, 0.07);
+  font-family: 'Inter', 'Segoe UI', Roboto, sans-serif;
+  font-size: 1.08rem;
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.75;
+  color: var(--primary-green);
+}
+
+.story-two-col-text {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+}
+
+.story-two-col-text p {
+  margin: 0;
+  font-family: 'Inter', 'Segoe UI', Roboto, sans-serif;
+  font-size: 0.98rem;
+  line-height: 1.8;
+  color: #374151;
+}
+
+/* =========================================
+   TIER 3: BENTO VALUE PILLARS
+   ========================================= */
+.bento-pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.bento-card {
+  background-color: var(--white);
+  border: 1px solid rgba(36, 101, 50, 0.12);
+  border-radius: 22px;
+  padding: 34px 30px;
+  box-shadow: 0 12px 32px rgba(36, 101, 50, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.bento-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--accent-green);
+  box-shadow: 0 20px 44px rgba(36, 101, 50, 0.12);
+}
+
+.bento-card.featured-bento {
+  background: linear-gradient(155deg, var(--primary-green) 0%, #194923 100%);
+  color: var(--white);
+  border-color: var(--primary-green);
+}
+
+.bento-number {
+  font-family: var(--font-primary);
+  font-size: 0.78rem;
+  letter-spacing: 2px;
+  color: var(--accent-green);
+  margin-bottom: 16px;
+}
+
+.bento-card h4 {
+  margin: 0 0 12px 0;
+  font-family: var(--font-primary);
+  font-size: 1.05rem;
+  letter-spacing: 0.6px;
+  color: var(--primary-green);
+}
+
+.featured-bento h4 {
+  color: var(--white);
+}
+
+.bento-card p {
+  margin: 0;
+  font-family: 'Inter', 'Segoe UI', Roboto, sans-serif;
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: #4b5563;
+}
+
+.featured-bento p {
+  color: rgba(243, 249, 241, 0.88);
+}
+
+/* =========================================
+   RESPONSIVE BREAKPOINTS
+   ========================================= */
+@media (max-width: 992px) {
+  .about-hero-banner {
+    min-height: 380px;
+    padding: 48px 5%;
+  }
+
+  .story-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .story-sidebar {
+    position: static;
+  }
+
+  .bento-pillars-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .about-story-container {
+    padding: 52px 18px 68px 18px;
+  }
+
+  .story-two-col-text {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .story-lead {
+    font-size: 1.08rem;
+  }
+}

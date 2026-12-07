@@ -35,7 +35,7 @@ export class Footer {
   ];
 
   socialLinks: SocialLink[] = [
-    { name: 'Instagram', url: 'https://instagram.com', iconClass: 'fa-brands fa-instagram' },
+    { name: 'Instagram', url: 'https://www.instagram.com/vanyora_naturals?fqnt=MWw3cG56aXI3eDluMQ==', iconClass: 'fa-brands fa-instagram' },
     { name: 'Facebook', url: 'https://facebook.com', iconClass: 'fa-brands fa-facebook-f' },
     { name: 'YouTube', url: 'https://youtube.com', iconClass: 'fa-brands fa-youtube' },
     { name: 'WhatsApp', url: 'https://whatsapp.com', iconClass: 'fa-brands fa-whatsapp' }

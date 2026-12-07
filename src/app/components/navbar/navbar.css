@@ -34,6 +34,9 @@
 .log .navbar-brand {
   line-height: 1.05;
   padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .log .navbar-brand img {
@@ -63,7 +66,7 @@
 
 .log .brand-sub {
   font-family: var(--font-secondary);
-  font-size: 0.72rem;
+  font-size: 0.52rem;
   font-weight: 600;
   color: var(--accent-green);
   text-transform: uppercase;
